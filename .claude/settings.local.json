@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest . -- --template react)",
+      "Bash(npm create vite@5 . -- --template react)",
+      "Bash(cd /mnt/c/Users/Owner/Documents/Meal\\\\ Planner && npm install:*)"
+    ]
+  }
+}
